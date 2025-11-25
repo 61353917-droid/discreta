@@ -1,0 +1,2 @@
+# discreta
+ejercicio clase
